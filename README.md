@@ -1,4 +1,4 @@
-# FLEXES FIGHT — versão simples
+# FLEXES FIGHT
 
 Projeto acadêmico fictício para a disciplina Administração de Websites.
 

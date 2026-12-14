@@ -1,17 +1,13 @@
 # FLEXES FIGHT
 
-Projeto acadêmico fictício para a disciplina Administração de Websites.
+Projeto acadêmico de evento de lutas e seletivas em Minas Gerais.
 
-## Como abrir
-1. Extraia a pasta do ZIP.
-2. Abra `index.html` no navegador.
-3. Use o menu para acessar as seções e o formulário.
+## 🌐 Acesse o site
 
-## Arquivos
-- `index.html`: página inicial.
-- `inscricao.html`: formulário demonstrativo.
-- `css/style.css`: aparência e adaptação para celular.
-- `js/script.js`: validação de idade e mensagem de confirmação.
+[**CLIQUE AQUI PARA ACESSAR O FLEXES FIGHT**](https://wellington-vinicius.github.io/flexes-fight/)
 
-## Observação
-O projeto é uma simulação acadêmica. O formulário não envia nem armazena dados e não realiza pagamentos. A taxa prevista de R$ 100 seria aplicável somente a atletas selecionados, fora deste site demonstrativo.
+## 💻 Tecnologias utilizadas
+
+- HTML
+- CSS
+- JavaScript

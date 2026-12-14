@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário demonstrativo de interesse nas seletivas FLEXES FIGHT.">
+    <title>Inscrição | FLEXES FIGHT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <a class="logo" href="index.html">FLEXES <span>FIGHT</span></a>
+        <nav>
+            <a href="index.html">Voltar ao início</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="secao formulario-area">
+            <p class="etiqueta">MANIFESTAÇÃO DE INTERESSE</p>
+            <h1>Quero participar</h1>
+            <p>Preencha os campos abaixo. Este formulário é apenas uma demonstração acadêmica e não envia nem armazena dados.</p>
+
+            <form id="formulario">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" name="idade" min="1" required>
+
+                <label for="modalidade">Modalidade</label>
+                <select id="modalidade" name="modalidade" required>
+                    <option value="">Selecione uma modalidade</option>
+                    <option>MMA</option>
+                    <option>Muay Thai</option>
+                    <option>Jiu-Jitsu</option>
+                    <option>Boxe</option>
+                    <option>Wrestling</option>
+                </select>
+
+                <label for="cidade">Cidade</label>
+                <input type="text" id="cidade" name="cidade" required>
+
+                <button class="botao" type="submit">ENVIAR INTERESSE</button>
+            </form>
+
+            <p id="mensagem" class="mensagem" aria-live="polite"></p>
+            <p class="aviso">A participação é destinada a maiores de 18 anos. A taxa prevista de R$ 100 seria cobrada somente de atletas selecionados, fora deste site demonstrativo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <a class="logo" href="index.html">FLEXES <span>FIGHT</span></a>
+        <p>Projeto acadêmico fictício • Administração de Websites</p>
+    </footer>
+
+</body>
+</html>

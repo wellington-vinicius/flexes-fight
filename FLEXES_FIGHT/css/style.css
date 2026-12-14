@@ -1,0 +1,216 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: #080808;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #e32636;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e32636;
+}
+
+/* DESTAQUE DA PÁGINA INICIAL */
+.destaque {
+    padding: 110px 8%;
+    background-color: #1b1b1b;
+}
+
+.etiqueta {
+    color: #e32636;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.destaque h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.destaque h1 span {
+    color: #e32636;
+}
+
+.destaque p {
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+/* BOTÕES */
+.botao {
+    display: inline-block;
+    background-color: #e32636;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    margin-top: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: #b91d2a;
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 65px 8%;
+}
+
+.secao h1,
+.secao h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.secao p {
+    max-width: 750px;
+    margin-bottom: 15px;
+}
+
+.fundo {
+    background-color: #1b1b1b;
+}
+
+/* MODALIDADES */
+.grade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.item-modalidade {
+    background-color: #292929;
+    border-left: 4px solid #e32636;
+    padding: 20px 25px;
+    font-weight: bold;
+    min-width: 145px;
+}
+
+/* PASSOS */
+.passos {
+    padding-left: 22px;
+    margin: 20px 0;
+}
+
+.passos li {
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO */
+.formulario-area {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+}
+
+label {
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #555;
+    background-color: #222;
+    color: white;
+    font-size: 16px;
+}
+
+.mensagem {
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.aviso {
+    margin-top: 25px;
+    color: #bbbbbb;
+    font-size: 13px;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #080808;
+    padding: 30px 8%;
+    text-align: center;
+}
+
+footer p {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* AJUSTE PARA CELULARES */
+@media (max-width: 650px) {
+    .cabecalho {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .destaque {
+        padding: 75px 8%;
+    }
+
+    .destaque h1 {
+        font-size: 34px;
+    }
+
+    .secao h1,
+    .secao h2 {
+        font-size: 26px;
+    }
+}
